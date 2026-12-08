@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sepak Bola Senja — Garuda Senja vs Komodo Biru</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #0d1f0d;
+    color: #f2f2f2;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  h1 { margin: 0 0 10px; font-size: 22px; letter-spacing: 0.5px; }
+  h1 span { color: #ffd23e; }
+  canvas {
+    width: min(960px, 96vw);
+    height: auto;
+    border: 4px solid #ffd23e;
+    border-radius: 10px;
+    background: #359235;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.55);
+  }
+  .hint {
+    margin: 12px 0 0;
+    max-width: 960px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cfe8cf;
+  }
+  .hint b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<h1>⚽ Sepak Bola Senja — <span>Garuda Senja vs Komodo Biru</span></h1>
+<canvas id="game" width="960" height="600"></canvas>
+<p class="hint">
+  <b>Gerak:</b> WASD / panah &nbsp;·&nbsp; <b>Lari:</b> Shift (stamina) &nbsp;·&nbsp;
+  <b>Tembak:</b> Spasi &nbsp;·&nbsp; <b>Umpan:</b> X &nbsp;·&nbsp;
+  <b>Klik:</b> gerak / umpan / tendang ke titik itu &nbsp;·&nbsp; <b>Jeda:</b> P<br>
+  Kamu mengendalikan penyerang Garuda Senja terdekat bola. Pertandingan 90 detik, 4 lawan 4, kiper menjaga gawang.
+</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
